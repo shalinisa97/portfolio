@@ -68,7 +68,7 @@ const ICONS = {
   FolderGit2,
 };
 
-const CERTS_STORAGE_KEY = 'shalini_portfolio_certificates_v1';
+const CERTS_STORAGE_KEY = 'shalini_portfolio_certificates_v2';
 
 function SectionHeader({ eyebrow, title, subtitle }) {
   return (

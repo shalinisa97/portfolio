@@ -108,8 +108,8 @@ export default function VerticalCertCarousel({ certificates, onSaveCertificates,
   }, [filteredCerts]);
 
   const stepAngle = 360 / Math.max(wheelItems.length, 4);
-  // Radius expands gently with more cards so they never overlap
-  const radius = Math.min(340, Math.max(210, Math.round((152 * wheelItems.length) / (2 * Math.PI) + 95)));
+  // Radius expands gently with more cards so all 8+ certificates orbit with crisp vertical spacing
+  const radius = Math.min(360, Math.max(215, Math.round((192 * wheelItems.length) / (2 * Math.PI) + 18)));
 
   // Smooth continuous VERTICAL (X-axis) rotation loop: rotates TOP → BOTTOM on front face
   useEffect(() => {
@@ -787,7 +787,13 @@ export default function VerticalCertCarousel({ certificates, onSaveCertificates,
                     rel="noreferrer"
                     className="btn-gradient inline-flex items-center gap-1.5 rounded-full px-5 py-2 text-xs font-semibold text-white"
                   >
-                    <span>Verify Link</span>
+                    <span>
+                      {viewerCert.credentialUrl.toLowerCase().endsWith('.pdf')
+                        ? 'Open Full PDF'
+                        : viewerCert.credentialUrl.startsWith('./assets/')
+                        ? 'Open Full Image'
+                        : 'Verify Link'}
+                    </span>
                     <ExternalLink className="h-3.5 w-3.5" />
                   </a>
                 )}

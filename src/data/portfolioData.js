@@ -39,19 +39,19 @@ export const education = [
   {
     id: 'ug',
     level: 'Undergraduate',
-    degree: 'First-Year Undergraduate',
-    institution: 'Currently Pursuing Degree Studies',
+    degree: 'B.E. Computer Science and Engineering',
+    institution: 'KPR Institute of Engineering and Technology (I CS-A)',
     period: 'Present',
     scoreLabel: 'Status',
     score: '1st Year',
     icon: 'GraduationCap',
     accent: 'pink',
     summary:
-      'Building a strong foundation across programming, analytical problem solving, communication, and product-oriented thinking while exploring data science and AI.',
+      'Pursuing B.E. Computer Science and Engineering (Autonomous, Affiliated to Anna University) — building foundations across programming, hackathons, cloud fundamentals, and product/data thinking.',
     highlights: [
-      'Exploring Python, C, C++, and AI productivity tools',
-      'Actively growing in product strategy & data intuition',
-      'Strengthening leadership through speaking & presentations',
+      'Active participant in hackathons, IEEE events & technical fests',
+      'Completed AWS Graviton & MathWorks MATLAB Onramp courses',
+      'Growing in product strategy, data science & public speaking',
     ],
   },
   {
@@ -317,8 +317,104 @@ export const starterCategories = [
 ];
 
 /**
- * Default certificates start empty so no fake credentials are displayed.
- * Shalini can add unlimited ("n") certificates right inside the live UI (saved in localStorage)
- * OR paste permanent certificate objects here for deployment.
+ * Built-in verified certificates (visible to everyone on the live site).
+ * Shalini can still add unlimited ("n") extra certificates directly in the UI.
  */
-export const defaultCertificates = [];
+export const defaultCertificates = [
+  {
+    id: 'builtin-fusion-2026',
+    isBuiltin: true,
+    title: 'FUSION 2026 – 24-Hours Hardware Hackathon',
+    issuer: 'KPR Institute of Engineering and Technology • IIC',
+    date: 'Dec 04–05, 2026',
+    category: 'Achievements',
+    description:
+      'Participated in the 24-hour hardware hackathon under Theme 8 – Industrial Automation and Robotics, organized by the Department of First Year Engineering, KPRIET.',
+    imageDataUrl: './assets/certificates/fusion-2026.jpg',
+    credentialUrl: './assets/certificates/fusion-2026.pdf',
+  },
+  {
+    id: 'builtin-aws-graviton',
+    isBuiltin: true,
+    title: 'AWS Graviton Processors Fundamentals',
+    issuer: 'AWS Training & Certification',
+    date: 'Nov 17, 2026',
+    category: 'Technical',
+    description:
+      'Completion certificate for learning the fundamentals of AWS Graviton processors and modern cloud compute architecture.',
+    imageDataUrl: './assets/certificates/aws-graviton.jpg',
+    credentialUrl: './assets/certificates/aws-graviton.pdf',
+  },
+  {
+    id: 'builtin-gitronix',
+    isBuiltin: true,
+    title: 'GITRONIX – GitHub Beyond the Basics',
+    issuer: 'IEEE Education Society, KPRIET Student Branch',
+    date: 'Oct 10, 2026',
+    category: 'Workshops',
+    description:
+      'Hands-on workshop participation exploring advanced Git and GitHub workflows (Certificate No.: IEEE/EDUSOC/EVENT/005).',
+    imageDataUrl: './assets/certificates/gitronix.jpg',
+    credentialUrl: './assets/certificates/gitronix.pdf',
+  },
+  {
+    id: 'builtin-chain-of-thought',
+    isBuiltin: true,
+    title: 'Chain-of-Thought – IEEE Day 2026',
+    issuer: 'IEEE KPRIET Student Branch • CIS & CS SBC',
+    date: 'Oct 09, 2026',
+    category: 'Technical',
+    description:
+      'Certificate of Participation for the "Chain-of-Thought" event organized as part of IEEE Day 2026 (Certificate No.: CIS64).',
+    imageDataUrl: './assets/certificates/chain-of-thought.jpg',
+    credentialUrl: './assets/certificates/chain-of-thought.pdf',
+  },
+  {
+    id: 'builtin-matlab-onramp',
+    isBuiltin: true,
+    title: 'MATLAB Onramp (100% Completed)',
+    issuer: 'MathWorks Training Services',
+    date: 'Oct 04, 2026',
+    category: 'Data Science',
+    description:
+      'Successfully completed 100% of the self-paced MATLAB Onramp course covering core analytical and computational workflows.',
+    imageDataUrl: './assets/certificates/matlab-onramp.jpg',
+    credentialUrl: './assets/certificates/matlab-onramp.pdf',
+  },
+  {
+    id: 'builtin-psg-copyrights',
+    isBuiltin: true,
+    title: "Copyrights & Trademark Workshop – E-Summit'26",
+    issuer: 'PSG College of Arts & Science • E-Cell & IIC',
+    date: 'Sep 28, 2026',
+    category: 'Workshops',
+    description:
+      'Participated in the Copyrights & Trademark Workshop organized by the Centre for Innovation, Incubation & Entrepreneurship, Coimbatore.',
+    imageDataUrl: './assets/certificates/psg-copyrights-workshop.jpeg',
+    credentialUrl: './assets/certificates/psg-copyrights-workshop.jpeg',
+  },
+  {
+    id: 'builtin-axios-26',
+    isBuiltin: true,
+    title: "AXIOS '26 – Inter-Collegiate Technical Fest",
+    issuer: 'PSG College of Technology • CSA (Arcesium | KLA+)',
+    date: 'Sep 25–26, 2026',
+    category: 'Technical',
+    description:
+      "Participated in the 3rd edition of AXIOS '26, an inter-collegiate technical fest hosted by the Department of Applied Mathematics & Computational Sciences.",
+    imageDataUrl: './assets/certificates/axios-26.jpg',
+    credentialUrl: './assets/certificates/axios-26.pdf',
+  },
+  {
+    id: 'builtin-uram-india-5',
+    isBuiltin: true,
+    title: 'URAM India 5th Edition – Organising Committee Volunteer',
+    issuer: 'Mukkudal Foundation',
+    date: '2026',
+    category: 'Achievements',
+    description:
+      'Certificate of Appreciation for serving as an Organising Committee Volunteer in the URAM India 5th Edition – National Level Robotics Competition (Theme: Military Tech).',
+    imageDataUrl: './assets/certificates/uram-india-5.jpg',
+    credentialUrl: './assets/certificates/uram-india-5.pdf',
+  },
+];
